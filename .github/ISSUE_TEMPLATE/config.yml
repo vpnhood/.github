@@ -1,0 +1,7 @@
+# The org-wide default: a vpnhood repo without its own .github/ISSUE_TEMPLATE sends new issues to the main
+# repo, where every VpnHood issue is tracked. A repo that keeps its own issues has its own config.yml.
+blank_issues_enabled: false
+contact_links:
+  - name: Open an issue in the VpnHood repo
+    url: https://github.com/vpnhood/VpnHood/issues/new
+    about: All VpnHood issues are tracked in one place, the main VpnHood repo.
